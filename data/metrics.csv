@@ -1,0 +1,8 @@
+timestamp,service,cpu_percent,memory_percent,p95_latency_ms,error_rate_percent,queue_depth
+2026-06-05T14:00:00Z,payment-service,61,72,900,0.4,12
+2026-06-05T14:05:00Z,payment-service,78,84,2600,2.1,15
+2026-06-05T14:10:00Z,payment-service,82,87,3100,4.8,18
+2026-06-05T14:00:00Z,order-service,55,68,700,0.3,8
+2026-06-05T14:10:00Z,order-service,70,74,1400,8.5,10
+2026-06-05T14:15:00Z,notification-service,52,63,650,0.5,250
+2026-06-05T14:20:00Z,auth-service,35,58,0,12.0,0

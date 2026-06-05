@@ -1,0 +1,37 @@
+[
+  {
+    "service": "payment-service",
+    "level": "ERROR",
+    "timestamp": "2026-06-05T14:04:30Z",
+    "message": "Connection timeout while calling postgres primary endpoint",
+    "trace_id": "trace-pay-1001"
+  },
+  {
+    "service": "payment-service",
+    "level": "WARN",
+    "timestamp": "2026-06-05T14:05:10Z",
+    "message": "Connection pool usage at 95 percent",
+    "trace_id": "trace-pay-1002"
+  },
+  {
+    "service": "order-service",
+    "level": "ERROR",
+    "timestamp": "2026-06-05T14:10:25Z",
+    "message": "Received 503 from payment-service while creating order",
+    "trace_id": "trace-order-2001"
+  },
+  {
+    "service": "notification-service",
+    "level": "WARN",
+    "timestamp": "2026-06-05T14:15:45Z",
+    "message": "Consumer lag increased for email-notification-topic",
+    "trace_id": "trace-notify-3001"
+  },
+  {
+    "service": "auth-service",
+    "level": "ERROR",
+    "timestamp": "2026-06-05T14:19:55Z",
+    "message": "Application failed to start due to missing environment variable JWT_PUBLIC_KEY",
+    "trace_id": "trace-auth-4001"
+  }
+]

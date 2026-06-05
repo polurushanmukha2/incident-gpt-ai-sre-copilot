@@ -1,0 +1,52 @@
+[
+  {
+    "alert_id": "ALERT-1001",
+    "service": "payment-service",
+    "severity": "critical",
+    "signal": "high_latency",
+    "message": "p95 latency crossed 2500ms for 10 minutes",
+    "timestamp": "2026-06-05T14:05:00Z",
+    "environment": "prod",
+    "team": "payments-platform"
+  },
+  {
+    "alert_id": "ALERT-1002",
+    "service": "payment-service",
+    "severity": "warning",
+    "signal": "db_connection_errors",
+    "message": "database connection pool saturation detected",
+    "timestamp": "2026-06-05T14:07:00Z",
+    "environment": "prod",
+    "team": "payments-platform"
+  },
+  {
+    "alert_id": "ALERT-1003",
+    "service": "order-service",
+    "severity": "critical",
+    "signal": "api_5xx_spike",
+    "message": "5xx error rate increased above 8%",
+    "timestamp": "2026-06-05T14:10:00Z",
+    "environment": "prod",
+    "team": "commerce-platform"
+  },
+  {
+    "alert_id": "ALERT-1004",
+    "service": "notification-service",
+    "severity": "warning",
+    "signal": "queue_depth_increase",
+    "message": "message queue depth increased above normal baseline",
+    "timestamp": "2026-06-05T14:15:00Z",
+    "environment": "prod",
+    "team": "platform-messaging"
+  },
+  {
+    "alert_id": "ALERT-1005",
+    "service": "auth-service",
+    "severity": "critical",
+    "signal": "crashloopbackoff",
+    "message": "multiple pods entered CrashLoopBackOff after deployment",
+    "timestamp": "2026-06-05T14:20:00Z",
+    "environment": "prod",
+    "team": "identity-platform"
+  }
+]
